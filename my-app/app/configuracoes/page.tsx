@@ -49,7 +49,7 @@ export default function ConfiguracoesPage() {
                     <Globe size={18}/> Idioma
                  </span>
                  <select className="p-2 border rounded-lg text-sm bg-white">
-                    <option>Português  (BR)</option>
+                    <option>Português (BR)</option>
                     <option>English (US)</option>
                     <option>Español</option>
                  </select>
